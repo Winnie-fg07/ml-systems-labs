@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/ml-systems-lab/lab06/results/mlruns/857158964402347625/60a35900a70e49098c821dbc508e33f6/artifacts
+end_time: 1794398929926
+entry_point_name: ''
+experiment_id: '857158964402347625'
+lifecycle_stage: active
+run_id: 60a35900a70e49098c821dbc508e33f6
+run_name: main
+run_uuid: 60a35900a70e49098c821dbc508e33f6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794398354745
+status: 3
+tags: []
+user_id: Winnie

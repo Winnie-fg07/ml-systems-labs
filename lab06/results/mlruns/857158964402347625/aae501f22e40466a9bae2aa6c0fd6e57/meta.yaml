@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/ml-systems-lab/lab06/results/mlruns/857158964402347625/aae501f22e40466a9bae2aa6c0fd6e57/artifacts
+end_time: 1794417016630
+entry_point_name: ''
+experiment_id: '857158964402347625'
+lifecycle_stage: active
+run_id: aae501f22e40466a9bae2aa6c0fd6e57
+run_name: adam_StepLR
+run_uuid: aae501f22e40466a9bae2aa6c0fd6e57
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794412824035
+status: 3
+tags: []
+user_id: Winnie

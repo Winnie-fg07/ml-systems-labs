@@ -1,0 +1,6 @@
+run,best_val_acc,final_val_acc,final_train_loss,test_acc
+adam_constant,0.9128,0.9128,0.2105,0.9033
+adam_StepLR,0.9062,0.9022,0.2213,0.9003
+adam_Cosine,0.9078,0.9078,0.216,0.902
+adam_ReduceLROnPlateau,0.9128,0.9128,0.2105,0.9033
+sgd_momentum_constant,0.9032,0.9018,0.2218,0.9079

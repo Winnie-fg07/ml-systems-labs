@@ -1,3 +1,10 @@
 .venv/
 data/
+__pycache__/lab06/results/checkpoints/
+# Python cache files
 __pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/ml-systems-lab/lab06/results/mlruns/857158964402347625/960c6f210d5645b8a714c53b5a627179/artifacts
+end_time: 1794427731684
+entry_point_name: ''
+experiment_id: '857158964402347625'
+lifecycle_stage: active
+run_id: 960c6f210d5645b8a714c53b5a627179
+run_name: adam_ReduceLROnPlateau
+run_uuid: 960c6f210d5645b8a714c53b5a627179
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794424187816
+status: 3
+tags: []
+user_id: Winnie

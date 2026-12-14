@@ -1,0 +1,15 @@
+seed: 42
+model: CNN            # MLP, CNN or Attention: use your best model from Lab 3
+data:
+  batch_size: 128
+  num_workers: 0
+  quick: false        # true uses only 10000 training images, for testing the script
+train:
+  epochs: 5
+  optimizer: adam     # adam or sgd
+  lr: 0.001
+  momentum: 0.9       # only used by sgd
+  scheduler: none     # none, step, cosine or plateau
+  accum_steps: 1
+mlflow:
+  experiment: lab06
