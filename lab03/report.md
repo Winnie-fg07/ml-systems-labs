@@ -1,4 +1,4 @@
-# Lab 3: Comparing MLP, CNN, and Attention Models
+# Lab 3: architectures and their cost
 
 ## Goal
 
