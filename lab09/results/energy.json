@@ -1,0 +1,36 @@
+[
+  {
+    "run": "training",
+    "seconds": 18.597451800014824,
+    "items": 55000,
+    "energy_kwh": 0.0004628104400332445,
+    "cpu_kwh": 0.00021958099603652955,
+    "ram_kwh": 4.5859841656714676e-05,
+    "cpu_power_w": 42.5,
+    "ram_power_w": 8.893017768859865,
+    "co2_g": 0.29306452932137134,
+    "country": "Poland",
+    "cpu_model": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "tracking_mode": "machine",
+    "wh_per_item": 8.414735273331718e-06,
+    "co2_mg_per_item": 0.005328445987661297,
+    "grid_g_per_kwh": 633.228
+  },
+  {
+    "run": "inference",
+    "seconds": 25.069946000003256,
+    "items": 50000,
+    "energy_kwh": 0.0005853233127539373,
+    "cpu_kwh": 0.00029605459753010013,
+    "ram_kwh": 6.180881103383722e-05,
+    "cpu_power_w": 42.5,
+    "ram_power_w": 8.893017768859865,
+    "co2_g": 0.37064311068855027,
+    "country": "Poland",
+    "cpu_model": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "tracking_mode": "machine",
+    "wh_per_item": 1.1706466255078747e-05,
+    "co2_mg_per_item": 0.007412862213771005,
+    "grid_g_per_kwh": 633.2280000000001
+  }
+]
