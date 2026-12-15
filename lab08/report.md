@@ -1,4 +1,4 @@
-# Lab 8: Quantization and Export
+# Lab 8- Quantization and Export
 
 ## 1. Goal
 Quantize weights by hand at several bit widths, apply dynamic and static
