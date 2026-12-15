@@ -1,0 +1,4 @@
+model,params,dense_size_kb,macs_m,test_acc,latency_b1_ms,latency_b128_ms,energy_j_per_1k,filters_removed,c1,c2,acc_before_ft,acc_after_ft
+structured_10pct,928456,3629.5,4.084,0.9226,2.6214,70.8731,10.6548,0.1,29,58,0.9131,0.9226
+structured_25pct,766826,2998.1,2.957,0.9225,2.5634,60.567,9.2283,0.25,24,48,0.8988,0.9225
+structured_50pct,510090,1995.1,1.521,0.921,2.3764,45.7109,7.0854,0.5,16,32,0.8119,0.921

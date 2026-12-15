@@ -1,0 +1,2 @@
+model,params,dense_size_kb,macs_m,test_acc,latency_b1_ms,latency_b128_ms,energy_j_per_1k
+baseline,1025866,4009.9,4.845,0.9155,3.1656,81.0577,12.2885

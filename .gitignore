@@ -7,4 +7,5 @@ __pycache__/
 
 # Virtual environments
 .venv/
-venv/
+venv/lab07/results/*.pt
+lab07/results/quick/
