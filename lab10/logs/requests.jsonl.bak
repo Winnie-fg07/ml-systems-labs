@@ -1,0 +1,5 @@
+{"time": "2026-12-08T17:19:41.910+00:00", "status": 200, "input_hash": "06412eb59bb2ceaa", "prediction": 7, "confidence": 0.8697, "latency_ms": 14.8122, "input_mean": 0.25713, "input_std": 0.38197}
+{"time": "2026-12-08T17:19:41.915+00:00", "status": 400, "input_hash": null, "prediction": null, "confidence": null, "latency_ms": 0.044, "error": "image must have shape [28, 28], got [27, 28]"}
+{"time": "2026-12-08T17:19:41.918+00:00", "status": 400, "input_hash": null, "prediction": null, "confidence": null, "latency_ms": 0.0906, "error": "pixel values must be in [0, 1] (grayscale divided by 255), got min 2.000, max 2.000"}
+{"time": "2026-12-08T17:19:41.920+00:00", "status": 400, "input_hash": null, "prediction": null, "confidence": null, "latency_ms": 0.0, "error": "invalid body: body.image: Field required"}
+{"time": "2026-12-08T17:19:41.922+00:00", "status": 400, "input_hash": null, "prediction": null, "confidence": null, "latency_ms": 0.0, "error": "invalid body: body.0: JSON decode error"}

@@ -1,0 +1,11 @@
+{
+  "model_file": "model.pt",
+  "model_sha256": "6aef7db6aceb",
+  "params": 997434,
+  "size_kb": 3899.8,
+  "acc_fixed_1000": 0.927,
+  "acc_test_10k": 0.918,
+  "lab8_accuracy": 0.918,
+  "regression_threshold": 0.898,
+  "ref_mean_of_means": 0.2856018841266632
+}

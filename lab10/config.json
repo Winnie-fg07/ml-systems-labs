@@ -1,0 +1,15 @@
+{
+  "model_path": "lab10/model/model.pt",
+  "test_set": "lab10/fixtures/test_1000.npz",
+  "reference": "lab10/fixtures/reference.npz",
+  "log_path": "lab10/logs/requests.jsonl",
+  "monitor_log": "lab10/logs/monitor.log",
+  "mean": 0.2860,
+  "std": 0.3530,
+  "torch_threads": 1,
+  "lab8_accuracy": 0.9180,
+  "regression_margin": 0.02,
+  "drift": {"window": 300, "ks_p": 0.01, "psi_max": 0.2, "psi_bins": 10},
+  "retrain": {"consecutive_drift_days": 3, "max_accuracy_drop": 0.05},
+  "lab9_offline_ms": {"p50": 0.585, "p95": 0.674, "p99": 0.707}
+}
