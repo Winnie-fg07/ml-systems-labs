@@ -1,0 +1,7 @@
+Deployment choices based on this machine's measured results
+Heuristic: Edge/Mobile candidates must stay within 2 percentage points of baseline test accuracy.
+
+Cloud: structured_pruned_50pct — highest measured test accuracy (0.9210).
+Edge: baseline — fastest batch-1 model within the accuracy threshold (2.195 ms).
+Mobile: distilled_plus_dynamic_quant — smallest model within the accuracy threshold (121.7 KB).
+TinyML: distilled_plus_dynamic_quant — smallest measured model (121.7 KB). This is only a relative candidate; actual TinyML suitability requires target-device memory and operator checks.

@@ -1,0 +1,86 @@
+{
+  "dataset": "Fashion-MNIST",
+  "input_shape": [
+    1,
+    1,
+    28,
+    28
+  ],
+  "test_samples": 10000,
+  "training_samples": 55000,
+  "quantization_backend": "fbgemm",
+  "calibration_samples": 500,
+  "manual_quantization": {
+    "8_bit": {
+      "qmax": 127,
+      "per_tensor_mse": 1.4033387287781807e-06,
+      "per_channel_mse": 6.618135444114159e-07
+    },
+    "4_bit": {
+      "qmax": 7,
+      "per_tensor_mse": 0.0004581562243402004,
+      "per_channel_mse": 0.00020974493236280978
+    },
+    "2_bit": {
+      "qmax": 1,
+      "per_tensor_mse": 0.027743564918637276,
+      "per_channel_mse": 0.012236754409968853
+    }
+  },
+  "onnx": {
+    "path": "C:\\ml-systems-lab\\lab08\\results\\baseline.onnx",
+    "max_absolute_error": 4.76837158203125e-06,
+    "agreement_below_1e-4": true,
+    "onnxruntime_batch1_latency_ms": 0.7037000004856964,
+    "onnx_size_kb": 4008.71484375
+  },
+  "models": [
+    {
+      "model": "baseline",
+      "test_accuracy": 0.9155,
+      "latency_batch1_ms": 2.194699999563454,
+      "size_kb": 4009.875
+    },
+    {
+      "model": "structured_pruned_50pct",
+      "test_accuracy": 0.921,
+      "latency_batch1_ms": 3.4190500000477186,
+      "size_kb": 1995.125
+    },
+    {
+      "model": "distilled_student",
+      "test_accuracy": 0.9087,
+      "latency_batch1_ms": 2.244149999569345,
+      "size_kb": 416.125
+    },
+    {
+      "model": "dynamic_quant_baseline",
+      "test_accuracy": 0.915,
+      "latency_batch1_ms": 3.6588500006473623,
+      "size_kb": 1061.986328125
+    },
+    {
+      "model": "static_quant_baseline",
+      "test_accuracy": 0.9129,
+      "latency_batch1_ms": 2.3601499997312203,
+      "size_kb": 1017.2578125
+    },
+    {
+      "model": "pruned_plus_dynamic_quant",
+      "test_accuracy": 0.9197,
+      "latency_batch1_ms": 2.8036499988957075,
+      "size_kb": 517.236328125
+    },
+    {
+      "model": "distilled_plus_dynamic_quant",
+      "test_accuracy": 0.908,
+      "latency_batch1_ms": 2.8991000008318224,
+      "size_kb": 121.736328125
+    }
+  ],
+  "environment": {
+    "python": "3.11.8",
+    "pytorch": "2.3.1+cpu",
+    "platform": "Windows-10-10.0.19045"
+  }
+}
