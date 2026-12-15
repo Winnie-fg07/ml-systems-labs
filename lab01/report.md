@@ -1,4 +1,4 @@
-# Lab 1: Environment and first system measurements
+# Lab 1- Environment and first system measurements
 
 ## Goal
 The goal of this lab was to set up a reproducible Python 3.11.8 environment, train two baseline models (logistic regression and random forest) on the Breast Cancer Wisconsin dataset, and measure their training time, inference latency, model size and memory use. I then compared the measurements with Cloud, Edge, Mobile and TinyML budgets to decide where each model could be deployed.
